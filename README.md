@@ -133,6 +133,10 @@ NIGHTSTAND_CAPTURE=../frontend/tests/fixtures/backend-answers.json .venv/bin/pyt
 
 ---
 
+## Disclaimer
+
+Nightstand does not host, index, or distribute copyrighted books, nor does it bypass DRM. You are responsible for configuring your own legal book sources and complying with copyright laws in your jurisdiction.
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
