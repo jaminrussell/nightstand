@@ -1,0 +1,1475 @@
+{
+ "session_first_run": {
+  "user": null,
+  "auth_mode": "pin",
+  "needs_setup": true,
+  "people": []
+ },
+ "session": {
+  "user": {
+   "id": 1,
+   "name": "Mia",
+   "is_admin": true
+  },
+  "auth_mode": "pin",
+  "needs_setup": false,
+  "people": [
+   {
+    "id": "1",
+    "name": "Mia"
+   }
+  ]
+ },
+ "home_empty": {
+  "shelves": [
+   {
+    "key": "trending",
+    "title": "Trending now",
+    "items": [
+     {
+      "id": "w_2bd513b5a07fcd0f",
+      "title": "Pride and Prejudice",
+      "subtitle": null,
+      "authors": [
+       {
+        "id": "a_80c0511e7077a4de",
+        "name": "Jane Austen"
+       }
+      ],
+      "cover_url": "/api/covers/w_2bd513b5a07fcd0f?v=0bb00c1acb",
+      "year": 1813,
+      "release_date": null,
+      "series": null,
+      "genres": [],
+      "kind": "book",
+      "rating": {
+       "value": 4.2,
+       "count": 300,
+       "source": "openlibrary"
+      },
+      "instant": false,
+      "library": null,
+      "job": null,
+      "reason": null
+     },
+     {
+      "id": "w_337d12ffb371dfd6",
+      "title": "Emma",
+      "subtitle": null,
+      "authors": [
+       {
+        "id": "a_80c0511e7077a4de",
+        "name": "Jane Austen"
+       }
+      ],
+      "cover_url": "/api/covers/w_337d12ffb371dfd6?v=0bb00c1acb",
+      "year": 1815,
+      "release_date": null,
+      "series": null,
+      "genres": [],
+      "kind": "book",
+      "rating": {
+       "value": 4.2,
+       "count": 300,
+       "source": "openlibrary"
+      },
+      "instant": false,
+      "library": null,
+      "job": null,
+      "reason": null
+     },
+     {
+      "id": "w_a7db2f5749544094",
+      "title": "Anne of Green Gables",
+      "subtitle": null,
+      "authors": [
+       {
+        "id": "a_566dca7a0c631e89",
+        "name": "L. M. Montgomery"
+       }
+      ],
+      "cover_url": "/api/covers/w_a7db2f5749544094?v=0bb00c1acb",
+      "year": 1908,
+      "release_date": null,
+      "series": {
+       "id": "s_7f9fe7807e9e8eb5",
+       "name": "Anne of Green Gables",
+       "position": "1",
+       "total": null,
+       "confidence": "provider"
+      },
+      "genres": [],
+      "kind": "book",
+      "rating": {
+       "value": 4.2,
+       "count": 300,
+       "source": "openlibrary"
+      },
+      "instant": false,
+      "library": null,
+      "job": null,
+      "reason": null
+     },
+     {
+      "id": "w_0be8ac66d68e8668",
+      "title": "Anne of Avonlea",
+      "subtitle": null,
+      "authors": [
+       {
+        "id": "a_566dca7a0c631e89",
+        "name": "L. M. Montgomery"
+       }
+      ],
+      "cover_url": "/api/covers/w_0be8ac66d68e8668?v=0bb00c1acb",
+      "year": 1909,
+      "release_date": null,
+      "series": {
+       "id": "s_7f9fe7807e9e8eb5",
+       "name": "Anne of Green Gables",
+       "position": "2",
+       "total": null,
+       "confidence": "provider"
+      },
+      "genres": [],
+      "kind": "book",
+      "rating": {
+       "value": 4.2,
+       "count": 300,
+       "source": "openlibrary"
+      },
+      "instant": false,
+      "library": null,
+      "job": null,
+      "reason": null
+     }
+    ],
+    "updated_at": "2026-12-25T19:30:07Z"
+   }
+  ],
+  "hero": {
+   "kind": "spotlight",
+   "title": "Trending now",
+   "work": {
+    "id": "w_2bd513b5a07fcd0f",
+    "title": "Pride and Prejudice",
+    "subtitle": null,
+    "authors": [
+     {
+      "id": "a_80c0511e7077a4de",
+      "name": "Jane Austen"
+     }
+    ],
+    "cover_url": "/api/covers/w_2bd513b5a07fcd0f?v=0bb00c1acb",
+    "year": 1813,
+    "release_date": null,
+    "series": null,
+    "genres": [],
+    "kind": "book",
+    "rating": {
+     "value": 4.2,
+     "count": 300,
+     "source": "openlibrary"
+    },
+    "instant": false,
+    "library": null,
+    "job": null,
+    "reason": "Trending now"
+   },
+   "blurb": null
+  },
+  "chips": []
+ },
+ "search": {
+  "items": [
+   {
+    "id": "w_2bd513b5a07fcd0f",
+    "title": "Pride and Prejudice",
+    "subtitle": null,
+    "authors": [
+     {
+      "id": "a_80c0511e7077a4de",
+      "name": "Jane Austen"
+     }
+    ],
+    "cover_url": "/api/covers/w_2bd513b5a07fcd0f?v=cc7e75b8a0",
+    "year": 1813,
+    "release_date": "1998-06-01",
+    "series": null,
+    "genres": [
+     "Classics"
+    ],
+    "kind": "book",
+    "rating": {
+     "value": 4.5,
+     "count": 1200,
+     "source": "apple"
+    },
+    "instant": false,
+    "library": null,
+    "job": null,
+    "reason": null
+   }
+  ],
+  "authors": [],
+  "series": [],
+  "corrected_query": null,
+  "partial": false,
+  "next_cursor": null
+ },
+ "job_new": {
+  "id": "j_9aa21091da384ade8e3820c991659c56",
+  "origin": "request",
+  "work": {
+   "id": "w_2bd513b5a07fcd0f",
+   "title": "Pride and Prejudice",
+   "subtitle": null,
+   "authors": [
+    {
+     "id": "a_80c0511e7077a4de",
+     "name": "Jane Austen"
+    }
+   ],
+   "cover_url": "/api/covers/w_2bd513b5a07fcd0f?v=cc7e75b8a0",
+   "year": 1813,
+   "release_date": "1998-06-01",
+   "series": null,
+   "genres": [
+    "Classics"
+   ],
+   "kind": "book",
+   "rating": {
+    "value": 4.5,
+    "count": 1200,
+    "source": "apple"
+   },
+   "instant": false,
+   "library": null,
+   "job": {
+    "id": "j_9aa21091da384ade8e3820c991659c56",
+    "origin": "request",
+    "work": null,
+    "title": "Pride and Prejudice",
+    "state": "QUEUED",
+    "progress": null,
+    "bytes_done": null,
+    "bytes_total": null,
+    "state_changed_at": "2026-12-25T19:30:08Z",
+    "progress_at": null,
+    "status_text": "Waiting to start",
+    "reason_code": null,
+    "reason": null,
+    "actions": [
+     "cancel"
+    ],
+    "candidate_count": 0,
+    "replaces_item_id": null,
+    "library_item_id": null,
+    "providers": [],
+    "keep_looking_until": null,
+    "created_at": "2026-12-25T19:30:08Z",
+    "updated_at": "2026-12-25T19:30:08Z",
+    "now": "2026-12-25T19:30:08Z"
+   },
+   "reason": null
+  },
+  "title": "Pride and Prejudice",
+  "state": "QUEUED",
+  "progress": null,
+  "bytes_done": null,
+  "bytes_total": null,
+  "state_changed_at": "2026-12-25T19:30:08Z",
+  "progress_at": null,
+  "status_text": "Waiting to start",
+  "reason_code": null,
+  "reason": null,
+  "actions": [
+   "cancel"
+  ],
+  "candidate_count": 0,
+  "replaces_item_id": null,
+  "library_item_id": null,
+  "providers": [],
+  "keep_looking_until": null,
+  "created_at": "2026-12-25T19:30:08Z",
+  "updated_at": "2026-12-25T19:30:08Z",
+  "now": "2026-12-25T19:30:08Z"
+ },
+ "candidates": {
+  "items": [
+   {
+    "id": 1,
+    "provider": "gutenberg",
+    "source_label": "Project Gutenberg",
+    "title": "Pride and Prejudice",
+    "author": "Jane Austen",
+    "format": "epub",
+    "size_bytes": null,
+    "language": "en",
+    "score": 98,
+    "recommended": true,
+    "warnings": []
+   }
+  ],
+  "hidden": [],
+  "rejected_count": 0
+ },
+ "work": {
+  "id": "w_2bd513b5a07fcd0f",
+  "title": "Pride and Prejudice",
+  "subtitle": null,
+  "authors": [
+   {
+    "id": "a_80c0511e7077a4de",
+    "name": "Jane Austen"
+   }
+  ],
+  "cover_url": "/api/covers/w_2bd513b5a07fcd0f?v=cc7e75b8a0",
+  "year": 1813,
+  "release_date": "1998-06-01",
+  "series": null,
+  "genres": [
+   "Classics"
+  ],
+  "kind": "book",
+  "rating": {
+   "value": 4.5,
+   "count": 1200,
+   "source": "apple"
+  },
+  "instant": false,
+  "library": {
+   "id": 1,
+   "work_id": "w_2bd513b5a07fcd0f",
+   "title": "Pride and Prejudice",
+   "author": "Jane Austen",
+   "cover_url": "/api/library/1/cover?v=1",
+   "series_name": null,
+   "series_position": null,
+   "format": "kepub",
+   "size_bytes": 6412,
+   "on_kobo": true,
+   "kobo_status": "waiting",
+   "warning": null,
+   "ready_at": "2026-12-25T19:30:08Z",
+   "downloaded_by_kobo_at": null,
+   "confirmed_at": null,
+   "reading": null,
+   "collections": [],
+   "added_at": "2026-12-25T19:30:08Z"
+  },
+  "job": {
+   "id": "j_9aa21091da384ade8e3820c991659c56",
+   "origin": "request",
+   "work": null,
+   "title": "Pride and Prejudice",
+   "state": "READY_TO_SYNC",
+   "progress": 1.0,
+   "bytes_done": null,
+   "bytes_total": null,
+   "state_changed_at": "2026-12-25T19:30:08Z",
+   "progress_at": null,
+   "status_text": "Ready. Tap Sync on your Kobo.",
+   "reason_code": null,
+   "reason": null,
+   "actions": [],
+   "candidate_count": 1,
+   "replaces_item_id": null,
+   "library_item_id": 1,
+   "providers": [
+    {
+     "name": "gutenberg",
+     "result": "ok",
+     "message": null
+    }
+   ],
+   "keep_looking_until": null,
+   "created_at": "2026-12-25T19:30:08Z",
+   "updated_at": "2026-12-25T19:30:08Z",
+   "now": "2026-12-25T19:30:08Z"
+  },
+  "reason": null,
+  "description_html": "<p>It is a truth universally acknowledged that a single man in possession of a good fortune must be in want of a wife. The Bennet family has five daughters and a small income.</p>",
+  "subjects": [],
+  "language": "en",
+  "isbn13": [
+   "9780141439518"
+  ],
+  "series_books": [],
+  "more_by_author": [
+   {
+    "id": "w_337d12ffb371dfd6",
+    "title": "Emma",
+    "subtitle": null,
+    "authors": [
+     {
+      "id": "a_80c0511e7077a4de",
+      "name": "Jane Austen"
+     }
+    ],
+    "cover_url": "/api/covers/w_337d12ffb371dfd6?v=0bb00c1acb",
+    "year": 1815,
+    "release_date": null,
+    "series": null,
+    "genres": [],
+    "kind": "book",
+    "rating": {
+     "value": 4.2,
+     "count": 300,
+     "source": "openlibrary"
+    },
+    "instant": false,
+    "library": null,
+    "job": null,
+    "reason": null
+   }
+  ],
+  "feedback": null
+ },
+ "job_pick": {
+  "id": "j_c48274d27ce741b2b4213b307b9d30cf",
+  "origin": "request",
+  "work": {
+   "id": "w_2bd513b5a07fcd0f",
+   "title": "Pride and Prejudice",
+   "subtitle": null,
+   "authors": [
+    {
+     "id": "a_80c0511e7077a4de",
+     "name": "Jane Austen"
+    }
+   ],
+   "cover_url": "/api/covers/w_2bd513b5a07fcd0f?v=cc7e75b8a0",
+   "year": 1813,
+   "release_date": "1998-06-01",
+   "series": null,
+   "genres": [
+    "Classics"
+   ],
+   "kind": "book",
+   "rating": {
+    "value": 4.5,
+    "count": 1200,
+    "source": "apple"
+   },
+   "instant": false,
+   "library": {
+    "id": 1,
+    "work_id": "w_2bd513b5a07fcd0f",
+    "title": "Pride and Prejudice",
+    "author": "Jane Austen",
+    "cover_url": "/api/library/1/cover?v=1",
+    "series_name": null,
+    "series_position": null,
+    "format": "kepub",
+    "size_bytes": 6412,
+    "on_kobo": true,
+    "kobo_status": "confirmed",
+    "warning": null,
+    "ready_at": "2026-12-25T19:30:08Z",
+    "downloaded_by_kobo_at": "2026-12-25T19:30:08Z",
+    "confirmed_at": "2026-12-25T19:30:08Z",
+    "reading": {
+     "status": "Reading",
+     "progress": 42.0,
+     "minutes_left": 180,
+     "updated_at": "2026-12-25T18:30:00Z",
+     "restore_to": null
+    },
+    "collections": [],
+    "added_at": "2026-12-25T19:30:08Z"
+   },
+   "job": {
+    "id": "j_c48274d27ce741b2b4213b307b9d30cf",
+    "origin": "request",
+    "work": null,
+    "title": "Pride and Prejudice",
+    "state": "QUEUED",
+    "progress": null,
+    "bytes_done": null,
+    "bytes_total": null,
+    "state_changed_at": "2026-12-25T19:30:08Z",
+    "progress_at": null,
+    "status_text": "Waiting to start",
+    "reason_code": null,
+    "reason": null,
+    "actions": [
+     "cancel"
+    ],
+    "candidate_count": 0,
+    "replaces_item_id": 1,
+    "library_item_id": null,
+    "providers": [],
+    "keep_looking_until": null,
+    "created_at": "2026-12-25T19:30:08Z",
+    "updated_at": "2026-12-25T19:30:08Z",
+    "now": "2026-12-25T19:30:08Z"
+   },
+   "reason": null
+  },
+  "title": "Pride and Prejudice",
+  "state": "QUEUED",
+  "progress": null,
+  "bytes_done": null,
+  "bytes_total": null,
+  "state_changed_at": "2026-12-25T19:30:08Z",
+  "progress_at": null,
+  "status_text": "Waiting to start",
+  "reason_code": null,
+  "reason": null,
+  "actions": [
+   "cancel"
+  ],
+  "candidate_count": 0,
+  "replaces_item_id": 1,
+  "library_item_id": null,
+  "providers": [],
+  "keep_looking_until": null,
+  "created_at": "2026-12-25T19:30:08Z",
+  "updated_at": "2026-12-25T19:30:08Z",
+  "now": "2026-12-25T19:30:08Z"
+ },
+ "job_needs_pick": {
+  "id": "j_c48274d27ce741b2b4213b307b9d30cf",
+  "origin": "request",
+  "work": {
+   "id": "w_2bd513b5a07fcd0f",
+   "title": "Pride and Prejudice",
+   "subtitle": null,
+   "authors": [
+    {
+     "id": "a_80c0511e7077a4de",
+     "name": "Jane Austen"
+    }
+   ],
+   "cover_url": "/api/covers/w_2bd513b5a07fcd0f?v=cc7e75b8a0",
+   "year": 1813,
+   "release_date": "1998-06-01",
+   "series": null,
+   "genres": [
+    "Classics"
+   ],
+   "kind": "book",
+   "rating": {
+    "value": 4.5,
+    "count": 1200,
+    "source": "apple"
+   },
+   "instant": false,
+   "library": {
+    "id": 1,
+    "work_id": "w_2bd513b5a07fcd0f",
+    "title": "Pride and Prejudice",
+    "author": "Jane Austen",
+    "cover_url": "/api/library/1/cover?v=1",
+    "series_name": null,
+    "series_position": null,
+    "format": "kepub",
+    "size_bytes": 6412,
+    "on_kobo": true,
+    "kobo_status": "confirmed",
+    "warning": null,
+    "ready_at": "2026-12-25T19:30:08Z",
+    "downloaded_by_kobo_at": "2026-12-25T19:30:08Z",
+    "confirmed_at": "2026-12-25T19:30:08Z",
+    "reading": {
+     "status": "Reading",
+     "progress": 42.0,
+     "minutes_left": 180,
+     "updated_at": "2026-12-25T18:30:00Z",
+     "restore_to": null
+    },
+    "collections": [],
+    "added_at": "2026-12-25T19:30:08Z"
+   },
+   "job": {
+    "id": "j_c48274d27ce741b2b4213b307b9d30cf",
+    "origin": "request",
+    "work": null,
+    "title": "Pride and Prejudice",
+    "state": "NEEDS_PICK",
+    "progress": null,
+    "bytes_done": null,
+    "bytes_total": null,
+    "state_changed_at": "2026-12-25T19:30:08Z",
+    "progress_at": null,
+    "status_text": "Choose the copy you want.",
+    "reason_code": "LOW_CONFIDENCE",
+    "reason": "Choose the copy you want.",
+    "actions": [
+     "pick",
+     "cancel"
+    ],
+    "candidate_count": 1,
+    "replaces_item_id": 1,
+    "library_item_id": null,
+    "providers": [
+     {
+      "name": "gutenberg",
+      "result": "ok",
+      "message": null
+     }
+    ],
+    "keep_looking_until": null,
+    "created_at": "2026-12-25T19:30:08Z",
+    "updated_at": "2026-12-25T19:30:08Z",
+    "now": "2026-12-25T19:30:08Z"
+   },
+   "reason": null
+  },
+  "title": "Pride and Prejudice",
+  "state": "NEEDS_PICK",
+  "progress": null,
+  "bytes_done": null,
+  "bytes_total": null,
+  "state_changed_at": "2026-12-25T19:30:08Z",
+  "progress_at": null,
+  "status_text": "Choose the copy you want.",
+  "reason_code": "LOW_CONFIDENCE",
+  "reason": "Choose the copy you want.",
+  "actions": [
+   "pick",
+   "cancel"
+  ],
+  "candidate_count": 1,
+  "replaces_item_id": 1,
+  "library_item_id": null,
+  "providers": [
+   {
+    "name": "gutenberg",
+    "result": "ok",
+    "message": null
+   }
+  ],
+  "keep_looking_until": null,
+  "created_at": "2026-12-25T19:30:08Z",
+  "updated_at": "2026-12-25T19:30:08Z",
+  "now": "2026-12-25T19:30:08Z"
+ },
+ "activity": {
+  "now": "2026-12-25T19:30:08Z",
+  "active": [
+   {
+    "id": "j_c48274d27ce741b2b4213b307b9d30cf",
+    "origin": "request",
+    "work": {
+     "id": "w_2bd513b5a07fcd0f",
+     "title": "Pride and Prejudice",
+     "subtitle": null,
+     "authors": [
+      {
+       "id": "a_80c0511e7077a4de",
+       "name": "Jane Austen"
+      }
+     ],
+     "cover_url": "/api/covers/w_2bd513b5a07fcd0f?v=cc7e75b8a0",
+     "year": 1813,
+     "release_date": "1998-06-01",
+     "series": null,
+     "genres": [
+      "Classics"
+     ],
+     "kind": "book",
+     "rating": {
+      "value": 4.5,
+      "count": 1200,
+      "source": "apple"
+     },
+     "instant": false,
+     "library": {
+      "id": 1,
+      "work_id": "w_2bd513b5a07fcd0f",
+      "title": "Pride and Prejudice",
+      "author": "Jane Austen",
+      "cover_url": "/api/library/1/cover?v=1",
+      "series_name": null,
+      "series_position": null,
+      "format": "kepub",
+      "size_bytes": 6412,
+      "on_kobo": true,
+      "kobo_status": "confirmed",
+      "warning": null,
+      "ready_at": "2026-12-25T19:30:08Z",
+      "downloaded_by_kobo_at": "2026-12-25T19:30:08Z",
+      "confirmed_at": "2026-12-25T19:30:08Z",
+      "reading": {
+       "status": "Reading",
+       "progress": 42.0,
+       "minutes_left": 180,
+       "updated_at": "2026-12-25T18:30:00Z",
+       "restore_to": null
+      },
+      "collections": [],
+      "added_at": "2026-12-25T19:30:08Z"
+     },
+     "job": {
+      "id": "j_c48274d27ce741b2b4213b307b9d30cf",
+      "origin": "request",
+      "work": null,
+      "title": "Pride and Prejudice",
+      "state": "NEEDS_PICK",
+      "progress": null,
+      "bytes_done": null,
+      "bytes_total": null,
+      "state_changed_at": "2026-12-25T19:30:08Z",
+      "progress_at": null,
+      "status_text": "Choose the copy you want.",
+      "reason_code": "LOW_CONFIDENCE",
+      "reason": "Choose the copy you want.",
+      "actions": [
+       "pick",
+       "cancel"
+      ],
+      "candidate_count": 1,
+      "replaces_item_id": 1,
+      "library_item_id": null,
+      "providers": [
+       {
+        "name": "gutenberg",
+        "result": "ok",
+        "message": null
+       }
+      ],
+      "keep_looking_until": null,
+      "created_at": "2026-12-25T19:30:08Z",
+      "updated_at": "2026-12-25T19:30:08Z",
+      "now": "2026-12-25T19:30:08Z"
+     },
+     "reason": null
+    },
+    "title": "Pride and Prejudice",
+    "state": "NEEDS_PICK",
+    "progress": null,
+    "bytes_done": null,
+    "bytes_total": null,
+    "state_changed_at": "2026-12-25T19:30:08Z",
+    "progress_at": null,
+    "status_text": "Choose the copy you want.",
+    "reason_code": "LOW_CONFIDENCE",
+    "reason": "Choose the copy you want.",
+    "actions": [
+     "pick",
+     "cancel"
+    ],
+    "candidate_count": 1,
+    "replaces_item_id": 1,
+    "library_item_id": null,
+    "providers": [
+     {
+      "name": "gutenberg",
+      "result": "ok",
+      "message": null
+     }
+    ],
+    "keep_looking_until": null,
+    "created_at": "2026-12-25T19:30:08Z",
+    "updated_at": "2026-12-25T19:30:08Z",
+    "now": "2026-12-25T19:30:08Z"
+   }
+  ],
+  "events": [
+   {
+    "at": "2026-12-25T19:30:08Z",
+    "job_id": "j_c48274d27ce741b2b4213b307b9d30cf",
+    "state": "NEEDS_PICK",
+    "message": "Choose the copy you want.",
+    "title": "Pride and Prejudice"
+   },
+   {
+    "at": "2026-12-25T19:30:08Z",
+    "job_id": "j_c48274d27ce741b2b4213b307b9d30cf",
+    "state": "SEARCHING",
+    "message": "Searching 1 source",
+    "title": "Pride and Prejudice"
+   },
+   {
+    "at": "2026-12-25T19:30:08Z",
+    "job_id": "j_c48274d27ce741b2b4213b307b9d30cf",
+    "state": "QUEUED",
+    "message": "Waiting to start",
+    "title": "Pride and Prejudice"
+   },
+   {
+    "at": "2026-12-25T19:30:08Z",
+    "job_id": "j_9aa21091da384ade8e3820c991659c56",
+    "state": "SYNCED_TO_KOBO",
+    "message": "The Kobo downloaded the book.",
+    "title": "Pride and Prejudice"
+   },
+   {
+    "at": "2026-12-25T19:30:08Z",
+    "job_id": "j_9aa21091da384ade8e3820c991659c56",
+    "state": "READY_TO_SYNC",
+    "message": "Ready. Tap Sync on your Kobo.",
+    "title": "Pride and Prejudice"
+   },
+   {
+    "at": "2026-12-25T19:30:08Z",
+    "job_id": "j_9aa21091da384ade8e3820c991659c56",
+    "state": "CONVERTING",
+    "message": "Checking the file",
+    "title": "Pride and Prejudice"
+   },
+   {
+    "at": "2026-12-25T19:30:08Z",
+    "job_id": "j_9aa21091da384ade8e3820c991659c56",
+    "state": "DOWNLOADING",
+    "message": "Downloading from Project Gutenberg",
+    "title": "Pride and Prejudice"
+   },
+   {
+    "at": "2026-12-25T19:30:08Z",
+    "job_id": "j_9aa21091da384ade8e3820c991659c56",
+    "state": "SEARCHING",
+    "message": "Searching 1 source",
+    "title": "Pride and Prejudice"
+   },
+   {
+    "at": "2026-12-25T19:30:08Z",
+    "job_id": "j_9aa21091da384ade8e3820c991659c56",
+    "state": "QUEUED",
+    "message": "Waiting to start",
+    "title": "Pride and Prejudice"
+   }
+  ]
+ },
+ "series": {
+  "id": "s_7f9fe7807e9e8eb5",
+  "name": "Anne of Green Gables",
+  "items": [
+   {
+    "id": "w_a7db2f5749544094",
+    "title": "Anne of Green Gables",
+    "subtitle": null,
+    "authors": [
+     {
+      "id": "a_566dca7a0c631e89",
+      "name": "L. M. Montgomery"
+     }
+    ],
+    "cover_url": "/api/covers/w_a7db2f5749544094?v=0bb00c1acb",
+    "year": 1908,
+    "release_date": null,
+    "series": {
+     "id": "s_7f9fe7807e9e8eb5",
+     "name": "Anne of Green Gables",
+     "position": "1",
+     "total": 2,
+     "confidence": "provider"
+    },
+    "genres": [],
+    "kind": "book",
+    "rating": {
+     "value": 4.2,
+     "count": 300,
+     "source": "openlibrary"
+    },
+    "instant": false,
+    "library": null,
+    "job": null,
+    "reason": null
+   },
+   {
+    "id": "w_0be8ac66d68e8668",
+    "title": "Anne of Avonlea",
+    "subtitle": null,
+    "authors": [
+     {
+      "id": "a_566dca7a0c631e89",
+      "name": "L. M. Montgomery"
+     }
+    ],
+    "cover_url": "/api/covers/w_0be8ac66d68e8668?v=0bb00c1acb",
+    "year": 1909,
+    "release_date": null,
+    "series": {
+     "id": "s_7f9fe7807e9e8eb5",
+     "name": "Anne of Green Gables",
+     "position": "2",
+     "total": 2,
+     "confidence": "provider"
+    },
+    "genres": [],
+    "kind": "book",
+    "rating": {
+     "value": 4.2,
+     "count": 300,
+     "source": "openlibrary"
+    },
+    "instant": false,
+    "library": null,
+    "job": null,
+    "reason": null
+   }
+  ],
+  "owned": 0,
+  "next_unread_id": "w_a7db2f5749544094"
+ },
+ "author": {
+  "id": "a_566dca7a0c631e89",
+  "name": "L. M. Montgomery",
+  "bio": null,
+  "photo_url": null,
+  "series": [
+   {
+    "series": {
+     "id": "s_7f9fe7807e9e8eb5",
+     "name": "Anne of Green Gables"
+    },
+    "items": [
+     {
+      "id": "w_a7db2f5749544094",
+      "title": "Anne of Green Gables",
+      "subtitle": null,
+      "authors": [
+       {
+        "id": "a_566dca7a0c631e89",
+        "name": "L. M. Montgomery"
+       }
+      ],
+      "cover_url": "/api/covers/w_a7db2f5749544094?v=0bb00c1acb",
+      "year": 1908,
+      "release_date": null,
+      "series": {
+       "id": "s_7f9fe7807e9e8eb5",
+       "name": "Anne of Green Gables",
+       "position": "1",
+       "total": 2,
+       "confidence": "provider"
+      },
+      "genres": [],
+      "kind": "book",
+      "rating": {
+       "value": 4.2,
+       "count": 300,
+       "source": "openlibrary"
+      },
+      "instant": false,
+      "library": null,
+      "job": null,
+      "reason": null
+     },
+     {
+      "id": "w_0be8ac66d68e8668",
+      "title": "Anne of Avonlea",
+      "subtitle": null,
+      "authors": [
+       {
+        "id": "a_566dca7a0c631e89",
+        "name": "L. M. Montgomery"
+       }
+      ],
+      "cover_url": "/api/covers/w_0be8ac66d68e8668?v=0bb00c1acb",
+      "year": 1909,
+      "release_date": null,
+      "series": {
+       "id": "s_7f9fe7807e9e8eb5",
+       "name": "Anne of Green Gables",
+       "position": "2",
+       "total": 2,
+       "confidence": "provider"
+      },
+      "genres": [],
+      "kind": "book",
+      "rating": {
+       "value": 4.2,
+       "count": 300,
+       "source": "openlibrary"
+      },
+      "instant": false,
+      "library": null,
+      "job": null,
+      "reason": null
+     }
+    ]
+   }
+  ],
+  "standalone": [],
+  "collections": []
+ },
+ "home": {
+  "shelves": [
+   {
+    "key": "trending",
+    "title": "Trending now",
+    "items": [
+     {
+      "id": "w_2bd513b5a07fcd0f",
+      "title": "Pride and Prejudice",
+      "subtitle": null,
+      "authors": [
+       {
+        "id": "a_80c0511e7077a4de",
+        "name": "Jane Austen"
+       }
+      ],
+      "cover_url": "/api/covers/w_2bd513b5a07fcd0f?v=cc7e75b8a0",
+      "year": 1813,
+      "release_date": "1998-06-01",
+      "series": null,
+      "genres": [
+       "Classics"
+      ],
+      "kind": "book",
+      "rating": {
+       "value": 4.5,
+       "count": 1200,
+       "source": "apple"
+      },
+      "instant": false,
+      "library": {
+       "id": 1,
+       "work_id": "w_2bd513b5a07fcd0f",
+       "title": "Pride and Prejudice",
+       "author": "Jane Austen",
+       "cover_url": "/api/library/1/cover?v=1",
+       "series_name": null,
+       "series_position": null,
+       "format": "kepub",
+       "size_bytes": 7524,
+       "on_kobo": true,
+       "kobo_status": "waiting",
+       "warning": null,
+       "ready_at": "2026-12-25T19:30:08Z",
+       "downloaded_by_kobo_at": null,
+       "confirmed_at": null,
+       "reading": null,
+       "collections": [],
+       "added_at": "2026-12-25T19:30:08Z"
+      },
+      "job": {
+       "id": "j_2b7aef3573b14e55a4cb68bbf3f9d10a",
+       "origin": "upload",
+       "work": null,
+       "title": "Pride and Prejudice",
+       "state": "READY_TO_SYNC",
+       "progress": 1.0,
+       "bytes_done": null,
+       "bytes_total": null,
+       "state_changed_at": "2026-12-25T19:30:08Z",
+       "progress_at": null,
+       "status_text": "Ready. Tap Sync on your Kobo.",
+       "reason_code": null,
+       "reason": null,
+       "actions": [],
+       "candidate_count": 0,
+       "replaces_item_id": 1,
+       "library_item_id": 1,
+       "providers": [],
+       "keep_looking_until": null,
+       "created_at": "2026-12-25T19:30:08Z",
+       "updated_at": "2026-12-25T19:30:08Z",
+       "now": "2026-12-25T19:30:13Z"
+      },
+      "reason": null
+     },
+     {
+      "id": "w_337d12ffb371dfd6",
+      "title": "Emma",
+      "subtitle": null,
+      "authors": [
+       {
+        "id": "a_80c0511e7077a4de",
+        "name": "Jane Austen"
+       }
+      ],
+      "cover_url": "/api/covers/w_337d12ffb371dfd6?v=0bb00c1acb",
+      "year": 1815,
+      "release_date": null,
+      "series": null,
+      "genres": [],
+      "kind": "book",
+      "rating": {
+       "value": 4.2,
+       "count": 300,
+       "source": "openlibrary"
+      },
+      "instant": false,
+      "library": null,
+      "job": null,
+      "reason": null
+     },
+     {
+      "id": "w_a7db2f5749544094",
+      "title": "Anne of Green Gables",
+      "subtitle": null,
+      "authors": [
+       {
+        "id": "a_566dca7a0c631e89",
+        "name": "L. M. Montgomery"
+       }
+      ],
+      "cover_url": "/api/covers/w_a7db2f5749544094?v=0bb00c1acb",
+      "year": 1908,
+      "release_date": null,
+      "series": {
+       "id": "s_7f9fe7807e9e8eb5",
+       "name": "Anne of Green Gables",
+       "position": "1",
+       "total": 2,
+       "confidence": "provider"
+      },
+      "genres": [],
+      "kind": "book",
+      "rating": {
+       "value": 4.2,
+       "count": 300,
+       "source": "openlibrary"
+      },
+      "instant": false,
+      "library": null,
+      "job": null,
+      "reason": null
+     },
+     {
+      "id": "w_0be8ac66d68e8668",
+      "title": "Anne of Avonlea",
+      "subtitle": null,
+      "authors": [
+       {
+        "id": "a_566dca7a0c631e89",
+        "name": "L. M. Montgomery"
+       }
+      ],
+      "cover_url": "/api/covers/w_0be8ac66d68e8668?v=0bb00c1acb",
+      "year": 1909,
+      "release_date": null,
+      "series": {
+       "id": "s_7f9fe7807e9e8eb5",
+       "name": "Anne of Green Gables",
+       "position": "2",
+       "total": 2,
+       "confidence": "provider"
+      },
+      "genres": [],
+      "kind": "book",
+      "rating": {
+       "value": 4.2,
+       "count": 300,
+       "source": "openlibrary"
+      },
+      "instant": false,
+      "library": null,
+      "job": null,
+      "reason": null
+     }
+    ],
+    "updated_at": "2026-12-25T19:30:07Z"
+   }
+  ],
+  "hero": {
+   "kind": "spotlight",
+   "title": "Trending now",
+   "work": {
+    "id": "w_337d12ffb371dfd6",
+    "title": "Emma",
+    "subtitle": null,
+    "authors": [
+     {
+      "id": "a_80c0511e7077a4de",
+      "name": "Jane Austen"
+     }
+    ],
+    "cover_url": "/api/covers/w_337d12ffb371dfd6?v=0bb00c1acb",
+    "year": 1815,
+    "release_date": null,
+    "series": null,
+    "genres": [],
+    "kind": "book",
+    "rating": {
+     "value": 4.2,
+     "count": 300,
+     "source": "openlibrary"
+    },
+    "instant": false,
+    "library": null,
+    "job": null,
+    "reason": "Trending now"
+   },
+   "blurb": null
+  },
+  "chips": []
+ },
+ "shelf": {
+  "key": "trending",
+  "title": "Trending now",
+  "items": [
+   {
+    "id": "w_2bd513b5a07fcd0f",
+    "title": "Pride and Prejudice",
+    "subtitle": null,
+    "authors": [
+     {
+      "id": "a_80c0511e7077a4de",
+      "name": "Jane Austen"
+     }
+    ],
+    "cover_url": "/api/covers/w_2bd513b5a07fcd0f?v=cc7e75b8a0",
+    "year": 1813,
+    "release_date": "1998-06-01",
+    "series": null,
+    "genres": [
+     "Classics"
+    ],
+    "kind": "book",
+    "rating": {
+     "value": 4.5,
+     "count": 1200,
+     "source": "apple"
+    },
+    "instant": false,
+    "library": {
+     "id": 1,
+     "work_id": "w_2bd513b5a07fcd0f",
+     "title": "Pride and Prejudice",
+     "author": "Jane Austen",
+     "cover_url": "/api/library/1/cover?v=1",
+     "series_name": null,
+     "series_position": null,
+     "format": "kepub",
+     "size_bytes": 7524,
+     "on_kobo": true,
+     "kobo_status": "waiting",
+     "warning": null,
+     "ready_at": "2026-12-25T19:30:08Z",
+     "downloaded_by_kobo_at": null,
+     "confirmed_at": null,
+     "reading": null,
+     "collections": [],
+     "added_at": "2026-12-25T19:30:08Z"
+    },
+    "job": {
+     "id": "j_2b7aef3573b14e55a4cb68bbf3f9d10a",
+     "origin": "upload",
+     "work": null,
+     "title": "Pride and Prejudice",
+     "state": "READY_TO_SYNC",
+     "progress": 1.0,
+     "bytes_done": null,
+     "bytes_total": null,
+     "state_changed_at": "2026-12-25T19:30:08Z",
+     "progress_at": null,
+     "status_text": "Ready. Tap Sync on your Kobo.",
+     "reason_code": null,
+     "reason": null,
+     "actions": [],
+     "candidate_count": 0,
+     "replaces_item_id": 1,
+     "library_item_id": 1,
+     "providers": [],
+     "keep_looking_until": null,
+     "created_at": "2026-12-25T19:30:08Z",
+     "updated_at": "2026-12-25T19:30:08Z",
+     "now": "2026-12-25T19:30:13Z"
+    },
+    "reason": null
+   },
+   {
+    "id": "w_337d12ffb371dfd6",
+    "title": "Emma",
+    "subtitle": null,
+    "authors": [
+     {
+      "id": "a_80c0511e7077a4de",
+      "name": "Jane Austen"
+     }
+    ],
+    "cover_url": "/api/covers/w_337d12ffb371dfd6?v=0bb00c1acb",
+    "year": 1815,
+    "release_date": null,
+    "series": null,
+    "genres": [],
+    "kind": "book",
+    "rating": {
+     "value": 4.2,
+     "count": 300,
+     "source": "openlibrary"
+    },
+    "instant": false,
+    "library": null,
+    "job": null,
+    "reason": null
+   },
+   {
+    "id": "w_a7db2f5749544094",
+    "title": "Anne of Green Gables",
+    "subtitle": null,
+    "authors": [
+     {
+      "id": "a_566dca7a0c631e89",
+      "name": "L. M. Montgomery"
+     }
+    ],
+    "cover_url": "/api/covers/w_a7db2f5749544094?v=0bb00c1acb",
+    "year": 1908,
+    "release_date": null,
+    "series": {
+     "id": "s_7f9fe7807e9e8eb5",
+     "name": "Anne of Green Gables",
+     "position": "1",
+     "total": 2,
+     "confidence": "provider"
+    },
+    "genres": [],
+    "kind": "book",
+    "rating": {
+     "value": 4.2,
+     "count": 300,
+     "source": "openlibrary"
+    },
+    "instant": false,
+    "library": null,
+    "job": null,
+    "reason": null
+   },
+   {
+    "id": "w_0be8ac66d68e8668",
+    "title": "Anne of Avonlea",
+    "subtitle": null,
+    "authors": [
+     {
+      "id": "a_566dca7a0c631e89",
+      "name": "L. M. Montgomery"
+     }
+    ],
+    "cover_url": "/api/covers/w_0be8ac66d68e8668?v=0bb00c1acb",
+    "year": 1909,
+    "release_date": null,
+    "series": {
+     "id": "s_7f9fe7807e9e8eb5",
+     "name": "Anne of Green Gables",
+     "position": "2",
+     "total": 2,
+     "confidence": "provider"
+    },
+    "genres": [],
+    "kind": "book",
+    "rating": {
+     "value": 4.2,
+     "count": 300,
+     "source": "openlibrary"
+    },
+    "instant": false,
+    "library": null,
+    "job": null,
+    "reason": null
+   }
+  ],
+  "updated_at": "2026-12-25T19:30:07Z",
+  "next_cursor": null
+ },
+ "library": {
+  "items": [
+   {
+    "id": 1,
+    "work_id": "w_2bd513b5a07fcd0f",
+    "title": "Pride and Prejudice",
+    "author": "Jane Austen",
+    "cover_url": "/api/library/1/cover?v=1",
+    "series_name": null,
+    "series_position": null,
+    "format": "kepub",
+    "size_bytes": 7524,
+    "on_kobo": true,
+    "kobo_status": "waiting",
+    "warning": null,
+    "ready_at": "2026-12-25T19:30:08Z",
+    "downloaded_by_kobo_at": null,
+    "confirmed_at": null,
+    "reading": null,
+    "collections": [],
+    "added_at": "2026-12-25T19:30:08Z"
+   }
+  ],
+  "next_cursor": null
+ },
+ "kobo": {
+  "now": "2026-12-25T19:30:13Z",
+  "api_endpoint": "http://127.0.0.1:8787/kobo/0000000000000000000000000000000000000000000000000000000000000000",
+  "conf_line": "api_endpoint=http://127.0.0.1:8787/kobo/0000000000000000000000000000000000000000000000000000000000000000",
+  "store_proxy": false,
+  "waiting_count": 1,
+  "devices": [
+   {
+    "id": 1,
+    "model": "Kobo Libra Colour",
+    "firmware": "4.46.23852",
+    "last_contact_at": "2026-12-25T19:30:08Z",
+    "last_sync_at": "2026-12-25T19:30:08Z",
+    "last_sync_ok": true
+   }
+  ]
+ },
+ "system": {
+  "now": "2026-12-25T19:30:13Z",
+  "version": "0.1.0",
+  "providers": [
+   {
+    "name": "gutenberg",
+    "label": "Project Gutenberg",
+    "enabled": true,
+    "ok": true,
+    "message": "Catalog is 0 days old.",
+    "checked_at": "2026-12-25T19:30:13Z"
+   },
+   {
+    "name": "standardebooks",
+    "label": "Standard Ebooks",
+    "enabled": false,
+    "ok": true,
+    "message": "Not set up. Add a Patrons Circle email to turn it on.",
+    "checked_at": null
+   },
+   {
+    "name": "shelfmark",
+    "label": "Shelfmark",
+    "enabled": false,
+    "ok": true,
+    "message": "Not set up.",
+    "checked_at": null
+   },
+   {
+    "name": "prowlarr",
+    "label": "Prowlarr",
+    "enabled": false,
+    "ok": true,
+    "message": "Not set up.",
+    "checked_at": null
+   }
+  ],
+  "kepubify": "kepubify 5.1.0",
+  "disk": {
+   "total_bytes": 8323067904,
+   "free_bytes": 8229335040
+  },
+  "last_backup": null,
+  "recent_errors": [],
+  "settings": {
+   "store_country": "CA",
+   "languages": [
+    "en"
+   ],
+   "contact_email": null,
+   "google_books_key": {
+    "set": false
+   },
+   "hardcover_token": {
+    "set": false
+   },
+   "standard_ebooks_email": {
+    "set": false
+   },
+   "shelfmark_url": null,
+   "shelfmark_api_key": {
+    "set": false
+   },
+   "prowlarr_url": null,
+   "prowlarr_api_key": {
+    "set": false
+   },
+   "torbox_api_key": {
+    "set": false
+   },
+   "kobo_store_proxy": false
+  }
+ }
+}

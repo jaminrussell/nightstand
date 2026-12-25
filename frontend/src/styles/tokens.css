@@ -1,0 +1,59 @@
+:root {
+  --paper: #FAF7F2; --card: #FFFFFF; --sunken: #F1ECE3; --line: #E4DCD0; --control: #8C8278;
+  --ink: #1C1917; --ink-2: #57504A; --ink-3: #6F675F;
+  --accent: #0F766E; --accent-press: #115E59; --on-accent: #FFFFFF;
+  --working: #115E59; --working-tint: #DCEDE9; --ready: #8A4B08; --ready-tint: #FBEBCB;
+  --onkobo: #3F6212; --onkobo-tint: #E8EFD6; --help: #9F1239; --help-tint: #FBE4E6;
+  --neutral: #57504A; --neutral-tint: #F1ECE3;
+
+  /* The ribbon sits on a cover, so its fills are the same in both themes. */
+  --ribbon-working: #0F766E; --ribbon-ready: #8A4B08; --ribbon-onkobo: #3F6212;
+  --ribbon-help: #9F1239; --ribbon-neutral: #57504A;
+
+  --cover-shadow: 0 1px 2px rgb(60 42 24 / .18), 0 8px 18px -8px rgb(60 42 24 / .28);
+  --cover-edge: inset 0 0 0 1px rgb(28 25 23 / .08);
+  --drawer-shadow: 0 -8px 40px rgb(60 42 24 / .18);
+  --scrim: rgb(28 25 23 / .42);
+  color-scheme: light;
+}
+
+[data-theme="evening"] {
+  --paper: #1B1613; --card: #26201B; --sunken: #14100E; --line: #3A312A; --control: #7D7168;
+  --ink: #F3EBDD; --ink-2: #C9BDAE; --ink-3: #A3968A;
+  --accent: #5EC4B6; --accent-press: #7DD3C7; --on-accent: #0E1F1C;
+  --working: #5EC4B6; --working-tint: #17332F; --ready: #E9B45F; --ready-tint: #3D2C12;
+  --onkobo: #A9C77A; --onkobo-tint: #28321A; --help: #F29BA7; --help-tint: #421C24;
+  --neutral: #C9BDAE; --neutral-tint: #332B25;
+
+  --cover-shadow: 0 0 0 0 transparent;
+  --cover-edge: inset 0 0 0 1px rgb(243 235 221 / .12);
+  --drawer-shadow: 0 -8px 40px rgb(0 0 0 / .5);
+  --scrim: rgb(0 0 0 / .6);
+  color-scheme: dark;
+}
+
+@theme inline {
+  --color-*: initial; /* no stock palette, so no stray blue */
+  --color-paper: var(--paper); --color-card: var(--card); --color-sunken: var(--sunken);
+  --color-line: var(--line); --color-control: var(--control);
+  --color-ink: var(--ink); --color-ink-2: var(--ink-2); --color-ink-3: var(--ink-3);
+  --color-accent: var(--accent); --color-accent-press: var(--accent-press);
+  --color-on-accent: var(--on-accent);
+  --color-working: var(--working); --color-working-tint: var(--working-tint);
+  --color-ready: var(--ready); --color-ready-tint: var(--ready-tint);
+  --color-onkobo: var(--onkobo); --color-onkobo-tint: var(--onkobo-tint);
+  --color-help: var(--help); --color-help-tint: var(--help-tint);
+  --color-neutral: var(--neutral); --color-neutral-tint: var(--neutral-tint);
+  --color-scrim: var(--scrim);
+  --color-white: #FFFFFF; --color-transparent: transparent; --color-current: currentColor;
+
+  --font-display: "Newsreader Variable", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans Variable", system-ui, sans-serif;
+
+  --radius-cover: 4px; --radius-control: 10px; --radius-card: 16px;
+
+  --breakpoint-*: initial;
+  --breakpoint-xs: 360px; --breakpoint-md: 768px; --breakpoint-lg: 1100px;
+
+  --ease-drawer: cubic-bezier(.2, .8, .2, 1);
+}

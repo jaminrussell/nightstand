@@ -1,0 +1,58 @@
+services:
+  nightstand:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: nightstand
+    restart: unless-stopped
+    stop_grace_period: 30s
+    env_file:
+      - .env
+    environment:
+      - DATA_DIR=/data
+      - DROP_DIR=/drop
+      - STATIC_DIR=/srv/static
+      - KEPUBIFY_PATH=/usr/local/bin/kepubify
+    ports:
+      - "${APP_BIND:-127.0.0.1}:${APP_PORT:-8088}:8787"
+    volumes:
+      - "${DATA_DIR:-./data}:/data"
+      - "${DROP_DIR:-./drop}:/drop"
+    networks:
+      - nightstand-net
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+  shelfmark:
+    profiles:
+      - shelfmark
+    image: "ghcr.io/calibrain/shelfmark-lite:${SHELFMARK_TAG:-v1.9.1}"
+    container_name: nightstand-shelfmark
+    restart: unless-stopped
+    environment:
+      - PUID=1000
+      - PGID=1000
+      - TZ=${TZ:-UTC}
+      - INGEST_DIR=/books
+      - SUPPORTED_FORMATS=epub
+      - SHELFMARK_API_KEY=${SHELFMARK_API_KEY:-}
+    ports:
+      # Admin UI bound to localhost only; configure via SSH tunnel
+      - "127.0.0.1:8084:8084"
+    volumes:
+      - "${SHELFMARK_DIR:-./shelfmark}/books:/books"
+      - "${SHELFMARK_DIR:-./shelfmark}/config:/config"
+    networks:
+      - nightstand-net
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+networks:
+  nightstand-net:
+    driver: bridge

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Nightstand">
+  <rect width="64" height="64" rx="14" fill="#1B1613"/>
+  <g id="book">
+    <path d="M17 11H20V53H17A3 3 0 0 1 14 50V14A3 3 0 0 1 17 11Z" fill="#C9BDAE"/>
+    <path d="M22 11H47A3 3 0 0 1 50 14V50A3 3 0 0 1 47 53H22Z" fill="#F3EBDD"/>
+    <path d="M14 18H20V20.5H14ZM14 43.5H20V46H14Z" fill="#1B1613"/>
+    <path d="M33 8H44V37L38.5 31.5L33 37Z" fill="#0F766E"/>
+  </g>
+</svg>

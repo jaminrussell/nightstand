@@ -1,0 +1,16 @@
+export const keys = {
+  session: ['session'] as const,
+  activity: ['activity'] as const,
+  library: ['library'] as const,
+  kobo: ['kobo'] as const,
+  home: ['home'] as const,
+  system: ['system'] as const,
+  shelf: (key: string) => ['shelf', key] as const,
+  search: (q: string, type: string, exact: boolean) => ['search', q, type, exact] as const,
+  works: ['work'] as const,
+  work: (id: string) => ['work', id] as const,
+  seriesAll: ['series'] as const,
+  series: (id: string) => ['series', id] as const,
+  author: (id: string) => ['author', id] as const,
+  candidates: (jobId: string) => ['candidates', jobId] as const,
+}
